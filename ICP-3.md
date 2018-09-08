@@ -16,20 +16,20 @@ https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_3/source/calo
 
 # APPROACH:
 
-** 1.Importing  libraries**:
+**1.Importing  libraries**:
 
 ![](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_3/Documentation/input1.PNG)
 
-** 2.Adding styles to web page:**
+**2.Adding styles to web page:**
 
 ![](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_3/Documentation/style.PNG)
 
 
-** 3.A simple interface is created with html taking input from user to hold the recipe name and retrieving the calories and serving weight for the recipe .**
+**3.A simple interface is created with html taking input from user to hold the recipe name and retrieving the calories and serving weight for the recipe .**
 
 ![](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_3/Documentation/input2.PNG)
 
-** 4.Adding the code to access the API of nutritionix for getting calorie and serving weight**
+**4.Adding the code to access the API of nutritionix for getting calorie and serving weight**
 
 ![](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_3/Documentation/nutritionix.PNG)
 
