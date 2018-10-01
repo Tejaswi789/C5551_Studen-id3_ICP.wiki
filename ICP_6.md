@@ -13,6 +13,11 @@ RegisterPage
 HomePage
 
 ### Code:https://github.com/Tejaswi789/C5551_Studen-id3_ICP/ICP_6
+
+### VideoLink
+'
+[https://www.useloom.com/share/df29b84c7b074a9cbe34a82c5b95e663](video)
+
 ### Module 1:
 
 ### Loginpage JS file:
@@ -33,9 +38,6 @@ HomePage
 
 ![home](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_6/Documentation/home.PNG)
 
-VideoLink
-'
-[https://www.useloom.com/share/df29b84c7b074a9cbe34a82c5b95e663](video)
 
 
 
