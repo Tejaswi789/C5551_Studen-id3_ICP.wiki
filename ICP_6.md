@@ -38,6 +38,10 @@ HomePage
 
 ![home](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_6/Documentation/home.PNG)
 
+### DEPLOYMENT
+
+![deploying in ionic lab](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_6/Documentation/DEPLOYED.PNG)
+
 
 
 
