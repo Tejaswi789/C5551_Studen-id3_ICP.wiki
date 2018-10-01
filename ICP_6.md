@@ -1,30 +1,37 @@
-Problem statement:Login, register pages using ionic.
+### Problem statement:
+Login, register pages using ionic.
 
-Name :Tejaswi Ayyadapu
-Class id: 3
+### Name :Tejaswi Ayyadapu
+### Class id: 3
 
-Approach : create login,register and home pages using ionic
+### Approach : create login,register and home pages using ionic
 
-Modules:
+### Modules:
 
 LoginPage
 RegisterPage
 HomePage
 
-Code:https://github.com/Tejaswi789/C5551_Studen-id3_ICP/ICP_6
-Module 1:
+### Code:https://github.com/Tejaswi789/C5551_Studen-id3_ICP/ICP_6
+### Module 1:
 
-Loginpage JS file:
+### Loginpage JS file:
 
 [Loginpage](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_6/Source/login/src/pages/home/home.ts)
 
-Module 2:
+### Module 2:
 
-RegsiterPage JS file:
+### RegsiterPage JS file:
 
 [Registerpage](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_6/Source/login/src/pages/register/register.ts)
 
-Output:
+### Output:
+
+![login](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_6/Documentation/Capture.PNG)
+
+![register](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_6/Documentation/register.PNG)
+
+![home](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_6/Documentation/home.PNG)
 
 
 
