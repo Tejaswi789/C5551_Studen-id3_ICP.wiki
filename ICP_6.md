@@ -11,3 +11,22 @@ LoginPage
 RegisterPage
 HomePage
 
+Code:https://github.com/Tejaswi789/C5551_Studen-id3_ICP/ICP_6
+Module 1:
+
+Loginpage JS file:
+
+[Loginpage](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_6/Source/login/src/pages/home/home.ts)
+
+Module 2:
+
+RegsiterPage JS file:
+
+[Registerpage](https://github.com/Tejaswi789/C5551_Studen-id3_ICP/blob/master/ICP_6/Source/login/src/pages/register/register.ts)
+
+Output:
+
+
+
+
+
